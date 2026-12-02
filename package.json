@@ -14,19 +14,19 @@
   "dependencies": {
     "@hono/zod-openapi": "^1.6.3",
     "@hono/zod-validator": "^0.9.1",
-    "@scalar/hono-api-reference": "^0.12.20",
+    "@scalar/hono-api-reference": "^0.12.28",
     "@varlock/cloudflare-integration": "^1.6.4",
-    "hono": "^4.13.18",
+    "hono": "^4.13.23",
     "hono-rate-limiter": "^0.5.4",
     "varlock": "^1.25.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.3",
+    "@biomejs/biome": "2.6.9",
     "@types/node": "^26.6.6",
     "husky": "^9.1.7",
     "typescript": "^7.0.2",
-    "ultracite": "8.1.0",
-    "wrangler": "^4.162.0"
+    "ultracite": "8.3.2",
+    "wrangler": "^4.170.0"
   }
 }
